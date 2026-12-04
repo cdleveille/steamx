@@ -42,13 +42,22 @@ const (
 	readTimeout   = 250 * time.Millisecond
 )
 
-// Steam Controller button bits mapped to Xbox 360 buttons. The back grip buttons, both
+// Back grip buttons (paddles).
+const (
+	gripR4 = 1 << 7
+	gripR5 = 1 << 8
+	gripL4 = 1 << 17
+	gripL5 = 1 << 18
+)
+
+// Steam Controller button bits mapped to Xbox 360 buttons. Each Xbox button is pressed
+// while any of its bits is set, so the back grip buttons double as face buttons. Both
 // trackpads and the quick access button have no XInput equivalent and are ignored.
 var buttonMap = [numKeys]uint32{
-	kA:     1 << 0,
-	kB:     1 << 1,
-	kX:     1 << 2,
-	kY:     1 << 3,
+	kA:     1<<0 | gripR5,
+	kB:     1<<1 | gripR4,
+	kX:     1<<2 | gripL5,
+	kY:     1<<3 | gripL4,
 	kR3:    1 << 5,
 	kStart: 1 << 6, // Menu
 	kRB:    1 << 9,

@@ -12,8 +12,9 @@ A small tray daemon for Linux that switches a **Steam Controller (2026)** betwee
 | A / B / X / Y, bumpers, analog triggers | A / B / X / Y, LB / RB, LT / RT |
 | Sticks and stick clicks, D-pad | Sticks, L3 / R3, D-pad |
 | View / Menu / Steam button | Back / Start / Guide |
+| Back grip buttons R4 / R5 / L4 / L5 | B / A / Y / X |
 | Rumble | Rumble |
-| Trackpads, grip buttons, `…` button, gyro | Disabled |
+| Trackpads, `…` button, gyro | Disabled |
 
 It works with the USB cable, the wireless puck (also the Steam Machine's built-in
 receiver) and Bluetooth. Controllers that connect while XInput mode is on are picked up
